@@ -1,0 +1,14 @@
+,Always long AUD/JPY,Rule A - plain carry,Rule B - filtered carry
+total_return,3.0255,2.1595,0.8288
+annualised_return,0.0532,0.0437,0.0227
+annualised_volatility,0.1461,0.1408,0.0809
+sharpe_ratio,0.4299,0.3764,0.3195
+max_drawdown,-0.4458,-0.4458,-0.2850
+calmar_ratio,0.1193,0.0981,0.0797
+price_return_contribution,,0.4900,0.2671
+carry_return_contribution,,0.9281,0.5239
+cost_contribution,,-0.0009,-0.0996
+time_in_market,,0.8954,0.4922
+number_of_trades,,2.0000,166.0000
+win_rate,,1.0000,0.2048
+avg_days_held,,4394.0000,30.5120

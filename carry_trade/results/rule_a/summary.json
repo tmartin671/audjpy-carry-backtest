@@ -1,0 +1,41 @@
+{
+  "config": {
+    "start": "2000-01-01",
+    "end": null,
+    "min_carry": 1.0,
+    "trend_window": 100,
+    "use_trend_filter": false,
+    "vol_window": 20,
+    "vol_baseline": 252,
+    "vol_spike_ratio": 1.5,
+    "use_vol_filter": false,
+    "leverage": 1.0,
+    "cost_bps": 3.0,
+    "rate_lag_months": 1,
+    "results_dir": "results"
+  },
+  "period": "2000-01-03 to 2026-11-20",
+  "strategy": {
+    "total_return": 2.159490090646032,
+    "annualised_return": 0.04372669266618057,
+    "annualised_volatility": 0.14076264900935087,
+    "sharpe_ratio": 0.37637558655700876,
+    "max_drawdown": -0.44576484733764543,
+    "calmar_ratio": 0.09809363149055067,
+    "price_return_contribution": 0.49002950562639713,
+    "carry_return_contribution": 0.9280754520547946,
+    "cost_contribution": -0.0009,
+    "time_in_market": 0.8954161103693814,
+    "number_of_trades": 2,
+    "win_rate": 1.0,
+    "avg_days_held": 4394.0
+  },
+  "buy_and_hold": {
+    "total_return": 3.0254791794003886,
+    "annualised_return": 0.053174828955742104,
+    "annualised_volatility": 0.14608999818906196,
+    "sharpe_ratio": 0.4298872977997865,
+    "max_drawdown": -0.44576484733764477,
+    "calmar_ratio": 0.119288968776546
+  }
+}
